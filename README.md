@@ -1,5 +1,7 @@
 # Osumare real estate landing page
 
+**Live Demo:** https://osumare-landing-kappa.vercel.app/
+
 Open [dist/index.html](dist/index.html) in a browser to preview the finished page. The build includes the React bundle, styles, and optimized artwork. It runs directly from disk.
 
 ## Rebuild from source
